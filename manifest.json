@@ -1,0 +1,15 @@
+{
+  "id": "community.katalog.indonesia",
+  "version": "1.0.0",
+  "name": "Katalog Indonesia",
+  "description": "Catalog film dan serial Indonesia (data dari TMDB). Hanya catalog, tanpa stream.",
+  "resources": ["catalog"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    { "type": "movie",  "id": "indo-film-populer",  "name": "🇮🇩 Film Indonesia Populer" },
+    { "type": "movie",  "id": "indo-film-terbaru",  "name": "🇮🇩 Film Indonesia Terbaru" },
+    { "type": "series", "id": "indo-series-populer", "name": "🇮🇩 Serial Indonesia Populer" },
+    { "type": "series", "id": "indo-series-terbaru", "name": "🇮🇩 Serial Indonesia Terbaru" }
+  ]
+}
