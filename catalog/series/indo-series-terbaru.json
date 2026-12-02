@@ -1,1 +1,356 @@
-{ "metas": [] }
+{
+ "metas": [
+  {
+   "id": "tt39018552",
+   "type": "series",
+   "name": "Alas Roban: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/ml4U8jtoxHAVkBGa44xL5eNixVx.jpg",
+   "description": "Seorang ibu bekerja di kamar jenazah di Semarang demi membiayai operasi mata anaknya dan menyelidiki hilangnya sang suami secara misterius di Alas Roban.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39370855",
+   "type": "series",
+   "name": "Night Shift for Cuties",
+   "poster": "https://image.tmdb.org/t/p/w500/3ANeExEIedWqdlUTVY7bfsL8vzc.jpg",
+   "description": "Dua penggemar berat pop berubah dari sahabat menjadi rival saat peluang untuk bertemu grup favorit mereka di Korea menguji batas-batas antara dedikasi dan obsesi.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39370832",
+   "type": "series",
+   "name": "Luka, Makan, Cinta",
+   "poster": "https://image.tmdb.org/t/p/w500/xb3dcLhSZv8LCsub5wwMpFqiFmq.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt40140800",
+   "type": "series",
+   "name": "Dunia Tanpa Tuhan",
+   "poster": "https://image.tmdb.org/t/p/w500/uX2EgfXi5NypGAn9PBbmgjNWvOd.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39845044",
+   "type": "series",
+   "name": "Keluarga Yang Tak Dirindukan",
+   "poster": "https://image.tmdb.org/t/p/w500/cC1sABAjJjUWXfIzDsxuBD3oPur.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38754708",
+   "type": "series",
+   "name": "Sugar Baby",
+   "poster": "https://image.tmdb.org/t/p/w500/nFm8YJxbAeyKdiZgtNL9q0je6yW.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt37544040",
+   "type": "series",
+   "name": "Ipar Adalah Maut: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/kr6FlDn5ce4HArzCaicqsDRvDO6.jpg",
+   "description": "\"Kisah tentang pernikahan yang tampaknya sempurna, namun mulai hancur ketika godaan dan pengkhianatan masuk ke dalam rumah tangga. Aris, seorang suami yang terlihat setia, diam-diam terlibat hubungan terlarang dengan adik iparnya sendiri. Apa yang awalnya hanya tatapan tersembunyi dan momen curi-curi, segera berkembang menjadi perselingkuhan berbahaya yang mengancam menghancurkan bukan hanya pernikahan, tetapi juga ikatan keluarga.\n\nSaat rahasia terungkap dan kebohongan semakin menumpuk, cinta berubah menjadi obsesi, kepercayaan menjadi kecurigaan, dan kesetiaan menjadi pengkhianatan. Ipar Adalah Maut adalah drama yang menggugah tentang hasrat, tipu daya, dan konsekuensi menghancurkan dari melanggar batas-batas yang seharusnya tidak pernah dilanggar.\"",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35671099",
+   "type": "series",
+   "name": "Ratu Ratu Queens: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/rf0NMolWIVNMxNgYmDwyyFkFHhb.jpg",
+   "description": "Empat wanita meninggalkan rumah mereka di Indonesia, lalu menjalin persahabatan tak lazim dan menghadapi banyak dilema eksentrik saat menjalani kehidupan di New York.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35672761",
+   "type": "series",
+   "name": "Roman Dendam",
+   "poster": "https://image.tmdb.org/t/p/w500/kyvcFGIOam0UCckczypT8z0m4WJ.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35672884",
+   "type": "series",
+   "name": "My Stupid Boss: The Animated Series",
+   "poster": "https://image.tmdb.org/t/p/w500/i8FHn3QhcWbXdZNsD998Jh4z8yM.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35668657",
+   "type": "series",
+   "name": "Losmen Bu Broto: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/lKPXfmtaCNTpby0B913aIkpANhI.jpg",
+   "description": "Bagi keluarga Broto, mengelola penginapan tercinta mereka di Yogyakarta tidak mudah—terutama saat putra bungsu mereka jatuh cinta kepada seorang tamu yang sudah menikah.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35672825",
+   "type": "series",
+   "name": "Theo & Ruza",
+   "poster": "https://image.tmdb.org/t/p/w500/2p9KQ1hF6p0hyvMhRyomRwYiMnj.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35913832",
+   "type": "series",
+   "name": "Culture Shock",
+   "poster": "https://image.tmdb.org/t/p/w500/f43Tu56Hjw8yamXdAIUboTNHQMw.jpg",
+   "description": "Seorang siswa polos bersumpah akan menjaga keperjakaan demi ibunya. Tekadnya diuji saat ia mendapat beasiswa sekolah di Jakarta dengan para remaja yang masih berkembang.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt34941905",
+   "type": "series",
+   "name": "Bad Guys",
+   "poster": "https://image.tmdb.org/t/p/w500/hAe6Br8rNGS9fyuR5xlDj2wwTfL.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt34660911",
+   "type": "series",
+   "name": "Cinta Mati",
+   "poster": "https://image.tmdb.org/t/p/w500/nhGTAkaYvVPi4O2l3xI3pOaqiJl.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt32020944",
+   "type": "series",
+   "name": "Zona Merah",
+   "poster": "https://image.tmdb.org/t/p/w500/pIZEWFjgrCsY0DiAK2geUL8G7XV.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt38624810",
+   "type": "series",
+   "name": "10 PM",
+   "poster": "https://image.tmdb.org/t/p/w500/865WCXHzFIt0IGlUMMkK0qJfMC9.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt33164138",
+   "type": "series",
+   "name": "Rekaman Terlarang",
+   "poster": "https://image.tmdb.org/t/p/w500/41MrZENGRsQXJdnnxg0KeiKcW0N.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt34659490",
+   "type": "series",
+   "name": "Jangan Salahkan Aku Selingkuh",
+   "poster": "https://image.tmdb.org/t/p/w500/hcMlQm740d48uzXIemG7YiOoQKJ.jpg",
+   "description": "Anna, seorang konselor pernikahan sukses, menghadapi kenyataan pahit saat suaminya, Dimas, berselingkuh. Terjebak dalam konflik pernikahan yang penuh pengkhianatan dan rasa sakit, Anna merencanakan balas dendam dengan mengungkap kebohongan dan kecurangan Dimas di tempat kerja. Didampingi Reyhan, konglomerat super kuat yang dengan tulus mencintai Anna, akankah Anna berhasil menemukan kebahagiaannya?",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt35792962",
+   "type": "series",
+   "name": "Sekotengs",
+   "poster": "https://image.tmdb.org/t/p/w500/m4JpxscSEO1BBzzwzLYZS7lg2mC.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt33399658",
+   "type": "series",
+   "name": "Dendam",
+   "poster": "https://image.tmdb.org/t/p/w500/qKuv4bFHlH96O63b6CvUWKMbvwW.jpg",
+   "description": "Setelah adik laki-lakinya, Alex, dibunuh dan ayahnya, Tomi, diculik oleh sindikat kriminal yang dikenal sebagai District 8, Renata mencari jawaban dan pembalasan dendam. James, pemilik bisnis MMA di lantai 3 gedung District 8, menasihati Renata bahwa untuk bertemu dengan pemimpin utama District 8, ia harus menjadi sosok yang terkemuka dan berguna bagi mereka. Renata kemudian berlatih bela diri dengan keras bersama Ferri, yang membimbingnya hingga ia menjadi polisi 10 tahun kemudian. Dalam salah satu operasi penyamaran yang dipimpin Renata, ia menemukan Tomi, ayahnya, dibunuh di salah satu tempat perjudian di District 8. Sepuluh tahun yang lalu, Tomi diculik oleh Sandra, salah satu pemimpin di District 8 yang mengendalikan bisnis prostitusi.",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt32524696",
+   "type": "series",
+   "name": "LOL: Last One Laughing Indonesia",
+   "poster": "https://image.tmdb.org/t/p/w500/yjfLw8pZbjspmMAgWaPtw645LKq.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt33501126",
+   "type": "series",
+   "name": "Alpha Girls",
+   "poster": "https://image.tmdb.org/t/p/w500/nC0hbZ6wn5G1tWaUPE5YBixgxDt.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt32903794",
+   "type": "series",
+   "name": "Ruangguru Clash of Champions",
+   "poster": "https://image.tmdb.org/t/p/w500/6rGp8st4bf0F7sQVj4CkSChqNIk.jpg",
+   "description": "Ruangguru Clash of Champions adalah sebuah serial web realitas permainan Indonesia yang diproduksi oleh perusahaan rintisan pendidikan Ruangguru. Acara ini mengadu kecerdasan dari puluhan mahasiswa dari universitas ternama di Indonesia maupun luar negeri.",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt29887354",
+   "type": "series",
+   "name": "Kawin Tangan",
+   "poster": "https://image.tmdb.org/t/p/w500/tKEkmiwuEIPUK5FB8nBgiZjqPMk.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt21962590",
+   "type": "series",
+   "name": "Joko Anwar's Nightmares and Daydreams",
+   "poster": "https://image.tmdb.org/t/p/w500/lEn6tQQzUPzXw0Jn2foySOaBM6F.jpg",
+   "description": "Kisah-kisah fenomena fiksi ilmiah supernatural terungkap dalam koleksi tujuh cerita mencengangkan yang saling terkait buah imajinasi sang penulis-sutradara, Joko Anwar.",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt31975671",
+   "type": "series",
+   "name": "Pay Later",
+   "poster": "https://image.tmdb.org/t/p/w500/jdQ2fYzROwaaCPRaQZoAcP30RId.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt31711083",
+   "type": "series",
+   "name": "Ellyas Pical",
+   "poster": "https://image.tmdb.org/t/p/w500/iiBxu83RWkUbjDoj8jhilNYxJW2.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt31258489",
+   "type": "series",
+   "name": "Keluarga Hitung-Hitungan",
+   "poster": "https://image.tmdb.org/t/p/w500/h4juZ5lZMLwCKuvYjjM6mYL2ZWj.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt32199869",
+   "type": "series",
+   "name": "Private Bodyguard",
+   "poster": "https://image.tmdb.org/t/p/w500/uT4UCMz46IflD9KBi1xIp5AAtP6.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt30624895",
+   "type": "series",
+   "name": "Ratu Adil",
+   "poster": "https://image.tmdb.org/t/p/w500/vl6Iyf4vo1epko4hp5zshIyBVu8.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt21986278",
+   "type": "series",
+   "name": "Komedi Kacau",
+   "poster": "https://image.tmdb.org/t/p/w500/xdGjXNy00tKuRVH95mtyu7QL0tc.jpg",
+   "description": "Setelah dikeluarkan dari perusahaannya sendiri, seorang pria malang harus menghadapi lika-liku pernikahannya yang rapuh dan klub komedinya yang mengalami kesulitan.",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt2085810",
+   "type": "series",
+   "name": "Happy Birth-Die",
+   "poster": "https://image.tmdb.org/t/p/w500/3olbygqciJWMaTnc5CzpZfoV1wY.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt30854720",
+   "type": "series",
+   "name": "90 Hari Mencari Suami",
+   "poster": "https://image.tmdb.org/t/p/w500/zASh7ibhFksMJw3TFVRv9XA1liK.jpg",
+   "description": "Eli, wanita modern yang cepat mencari pasangan. Ia takut mitos menjadi perawan tua jika adiknya mau menikah menjadi kenyataan.",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt22458716",
+   "type": "series",
+   "name": "Tira",
+   "poster": "https://image.tmdb.org/t/p/w500/vrWfqRCQ1h4jIQiJqweOBsmCcDr.jpg",
+   "description": "Tira Adalah serial web Indonesia produksi Screenplay Films dan Screenplay Bumilangit yang akan ditayangkan di Disney+ Hotstar. Serial ini dibintangi oleh Chelsea Islan.",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt29688988",
+   "type": "series",
+   "name": "Comedy Island Indonesia",
+   "poster": "https://image.tmdb.org/t/p/w500/4L5n3XmSnkRCg3JnKlwRikAfU48.jpg",
+   "description": "Comedy Island Indonesia mengumpulkan sembilan aktor dan komedian Indonesia di sebuah pulau tak dikenal, menantang mereka dalam pertunjukan permainan komedi improvisasi yang mempertaruhkan kelangsungan hidup dan kepulangan mereka.",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt30787966",
+   "type": "series",
+   "name": "Lilin Alena",
+   "poster": "https://image.tmdb.org/t/p/w500/xNExh1oLlzJ6vpoNA60VvIJ0BFL.jpg",
+   "description": "Namaku Alena, Di saat semua remaja seusiaku merayakan ulang tahun bersama orang yang mereka sayangi. Aku hanya merayakannya bersama lilin dan alat pemantik di kamar seorang diri. Cahayanya tidak bisa membuat hidupku terang, justru sebaliknya, cahaya itu membuat hidupku menjadi lebih gelap. Aku - anak yang lahir dari wanita yang tidak dicintai...",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt21279114",
+   "type": "series",
+   "name": "Gadis Kretek",
+   "poster": "https://image.tmdb.org/t/p/w500/bGn7dGysvut3RzbwcTupisAYElN.jpg",
+   "description": "Perjalanan cinta dan penemuan jati diri seorang perajin berbakat dimulai saat ia menentang tradisi industri rokok kretek di Indonesia pada tahun 1960-an.",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt27680951",
+   "type": "series",
+   "name": "Rencana Besar",
+   "poster": "https://image.tmdb.org/t/p/w500/6jNMUFlMh3kYvqpq9ZtxYr6S1Yl.jpg",
+   "description": "Sebuah bank kehilangan uang 17 Milyar, ketika diselidiki, pencurian ini hanyalah pintu bagi terbukanya kebobrokan bank yang lebih mengerikan, berhubungan dengan krisis moneter tahun 1998 dan pencalonan presiden ke depan.",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt28629591",
+   "type": "series",
+   "name": "TN",
+   "poster": "https://image.tmdb.org/t/p/w500/x9peuS14TOX2EfEZBAwmpEZpp9H.jpg",
+   "description": "Kost South House berada di bawah pengawasan Yasmin, kedatangan Kai, seorang Content Creator amatir yang sedang merintis. Bukannya tenang, Kai justru malah mendapat banyak masalah dengan teman-teman kosnya yang lain.",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt27161665",
+   "type": "series",
+   "name": "Losmen Melati",
+   "poster": "https://image.tmdb.org/t/p/w500/d0sEXLntEXprOfjHYcrMtIaV3iq.jpg",
+   "description": "",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt27852239",
+   "type": "series",
+   "name": "CinLock: Love, Camera, Action!",
+   "poster": "https://image.tmdb.org/t/p/w500/rckjxxUJ0Y0QaYs0ZBU1GyFM3Gb.jpg",
+   "description": "",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt28628460",
+   "type": "series",
+   "name": "CLLCA!",
+   "poster": "https://image.tmdb.org/t/p/w500/2m47LYOWuIYYcCVeZUIbUvOrdZc.jpg",
+   "description": "",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt24059512",
+   "type": "series",
+   "name": "Hubungi Agen Gue!",
+   "poster": "https://image.tmdb.org/t/p/w500/l82tyzuGVzWZffNErgueDLwQtRq.jpg",
+   "description": "",
+   "releaseInfo": "2023"
+  }
+ ]
+}

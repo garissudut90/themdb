@@ -1,1 +1,460 @@
-{ "metas": [] }
+{
+ "metas": [
+  {
+   "id": "tt39073352",
+   "type": "movie",
+   "name": "Pulang Kampung",
+   "poster": "https://image.tmdb.org/t/p/w500/wsipU0tvTmrSTsBh7pe6r8pk58z.jpg",
+   "description": "Dalam rangka menjadi Caleg sesuai perintah ayahnya, Daniel, pemuda Batak kelahiran Jakarta, terpaksa pulang kampung untuk belajar budaya Batak ditemani Uli, sepupunya yang tinggal di Danau Toba. Masalah muncul ketika Daniel ternyata bukan cuma jatuh cinta pada budaya Batak, tapi juga pada Uli.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt42153583",
+   "type": "movie",
+   "name": "People Pleaser: Si Paling Gak Enakan",
+   "poster": "https://image.tmdb.org/t/p/w500/j2oxt48zdUPbJdnoiCTCOURIj22.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt27246088",
+   "type": "movie",
+   "name": "Hamka: Awal Mula Vol. 3",
+   "poster": "https://image.tmdb.org/t/p/w500/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39370926",
+   "type": "movie",
+   "name": "Serangan Balik",
+   "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
+   "description": "Ketika geng mematikan menyerbu rumah terpencilnya, seorang veteran yang dihantui rasa bersalah dan cucu-cucu yang nyaris tak dikenalnya harus bersatu demi bertahan hidup.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39961089",
+   "type": "movie",
+   "name": "Gak Ada Matinya",
+   "poster": "https://image.tmdb.org/t/p/w500/8ErJ8LI5HDEktGsOTaak51V6iiU.jpg",
+   "description": "Di tengah kondisi keuangannya yang sedang berantakan, Binsar (Oki Rengga) tak tahu ini kabar baik atau buruk: Luhut (Mathias Muchus), bapaknya yang baru meninggal mewariskan asuransi 2 miliar. Namun di dalam mobil jenazah, Luhut tiba-tiba bangkit lagi. Binsar pun harus menyembunyikan bapaknya, - terutama dari Fahri (Fedi Nuril), seorang investigator asuransi, setidaknya sampai santunan asurasinya cair.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39375825",
+   "type": "movie",
+   "name": "GJLS: Berapi-Api",
+   "poster": "https://image.tmdb.org/t/p/w500/5UmjjDLFpLnhIKDxqeH9KMY7cT6.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39073337",
+   "type": "movie",
+   "name": "Laut Bercerita",
+   "poster": "https://image.tmdb.org/t/p/w500/8FqJSSMPaKJzqq2VVxVmdHUozLY.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43635436",
+   "type": "movie",
+   "name": "Bapak Paling Jujur",
+   "poster": "https://image.tmdb.org/t/p/w500/dO4XM18B792WojquLq3oF98eZM5.jpg",
+   "description": "Pencitraan udah disiapin. Jonas Prakoso dan Sambodo udah siap banget jadi calon gubernur dan wakil gubernur idaman. Tapi kutukan nenek bikin Jonas GAK BISA BOHONG SAMA SEKALI!  Kepikiran apa, nyeplos. Di depan keluarga, timses, lawan politik, sampai rakyat.  Kalau mulut nggak punya rem, siap-siap semuanya kebongkar!",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt41272731",
+   "type": "movie",
+   "name": "Kuasa Gelap: Perjanjian Darah",
+   "poster": "https://image.tmdb.org/t/p/w500/pnr5cn7TJlGw6yUMgbCtDkGRLuQ.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt44773462",
+   "type": "movie",
+   "name": "Ibu, Bagaimana Aku Tanpamu?",
+   "poster": "https://image.tmdb.org/t/p/w500/zaL5fqcgMlBdkrwRF1g7XLDsbj0.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt35486488",
+   "type": "movie",
+   "name": "Memburu Pemangsa",
+   "poster": "https://image.tmdb.org/t/p/w500/iF8QBPgMvrqv1HEIPH2eIh6Z4eQ.jpg",
+   "description": "Sekelompok jurnalis sedang menginvestigasi kasus pembunuhan anak, namun tiap petunjuk justru membuka teror baru, dan mencari tahu terlalu dalam membuat mereka dalam bahaya yang tak mereka pahami.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt36459577",
+   "type": "movie",
+   "name": "Empat Musim Pertiwi",
+   "poster": "https://image.tmdb.org/t/p/w500/gjDK2E0FNwCxy3B915ODQZfy4QD.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt46084824",
+   "type": "movie",
+   "name": "Skenario Sang Jenderal",
+   "poster": "https://image.tmdb.org/t/p/w500/vAxYdcUh1MlZbidvGtYEHj0yLc2.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39098905",
+   "type": "movie",
+   "name": "Agensi Rumah Tangga",
+   "poster": "https://image.tmdb.org/t/p/w500/izJp2kvztGvIhipcobvXCghyHo0.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39060117",
+   "type": "movie",
+   "name": "Rumah Singgah",
+   "poster": "https://image.tmdb.org/t/p/w500/m3N5NcK4rE7GOaWAuefr0xbncpX.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43602769",
+   "type": "movie",
+   "name": "Dan Bandung",
+   "poster": "https://image.tmdb.org/t/p/w500/fSK0eQ6toOrjTpRtqB1WoqN50cc.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43461160",
+   "type": "movie",
+   "name": "Harusnya Horror",
+   "poster": "https://image.tmdb.org/t/p/w500/7QLvsZQvDty6LAyelxRLYxwafzP.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38907288",
+   "type": "movie",
+   "name": "Ketok Mejik",
+   "poster": "https://image.tmdb.org/t/p/w500/csjeLHdrHyroPEhQstggsVFbAAs.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43637127",
+   "type": "movie",
+   "name": "Seni Merayu Tuhan",
+   "poster": "https://image.tmdb.org/t/p/w500/9FKdveotnNKii0bQ2AGTr6HPW1r.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt42576337",
+   "type": "movie",
+   "name": "Kado untuk Ibu",
+   "poster": "https://image.tmdb.org/t/p/w500/mesfuHCo4m7LlDZwKKhCM5pJzxI.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43460667",
+   "type": "movie",
+   "name": "Sihir Tanah Kubur",
+   "poster": "https://image.tmdb.org/t/p/w500/n2Xmauiiu3rzNaToB2GMQZ6WG4J.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33702073",
+   "type": "movie",
+   "name": "Cek Khodam",
+   "poster": "https://image.tmdb.org/t/p/w500/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39370887",
+   "type": "movie",
+   "name": "Aku Sebelum Aku",
+   "poster": "https://image.tmdb.org/t/p/w500/xmwPr0YOFS6vC3aydnE85gxp36t.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39073191",
+   "type": "movie",
+   "name": "402 Rumah Sakit Angker Korea",
+   "poster": "https://image.tmdb.org/t/p/w500/9dDkd44FlBpiWimkaf8boZgFLkU.jpg",
+   "description": "Demi mendapatkan 3 Juta Penonton, content creator yang dikenal dengan nama Para Pencari Hantu, memilih untuk melakukan live streaming di sebuah rumah sakit paling angker di Korea Selatan. Juna (Arbani Yasiz), Adit (Saputra Kori), Bara (Elang El Gibran), Arum (Diandra Agatha), Yuri (Lea Ciarachel), Tyas (Aylena Fusil), dan Daeho (Jang Han Sol), bukan hanya akan mendapatkan content yang menarik banyak penonton, mereka juga mendapatkan pengalaman paling mengerikan, mencekam bahkan mematikan yang tak pernah mereka bisa bayangkan sebelumnya.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt36468125",
+   "type": "movie",
+   "name": "FOUFO",
+   "poster": "https://image.tmdb.org/t/p/w500/3J1fBDGQVIofbQ1aS1F60Ag1Vg2.jpg",
+   "description": "Di tengah kesulitan ekonomi di Kampung Rombeng, Muslim (Tretan Muslim), seorang pengepul rongsok keturunan Madura terdesak harus segera melunasi sisa biaya ibadah haji ibunya. Situasi berubah ketika ia menemukan bangkai UFO jatuh di pinggiran kota. Alih-alih menjual besi UFO, Muslim justru menyembunyikan UFO dan alien sekarat, lalu ia namai Foufo. Di luar dugaan, teknologi canggih Foufo berhasil menyelesaikan berbagai masalah keluarga Muslim. Namun, konflik memuncak saat tenggat waktu pelunasan haji tiba dan Foufo kehabisan energi. Muslim kini dihadapkan pada dilema krusial: memberangkatkan haji ibunya, atau membantu Foufo pulang ke kapal induknya?",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39736467",
+   "type": "movie",
+   "name": "Petaka Gunung Welirang",
+   "poster": "https://image.tmdb.org/t/p/w500/5xGB0dyoA0hpa0WtrKnqmMXvU5c.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39307081",
+   "type": "movie",
+   "name": "Jangan Buang Ibu",
+   "poster": "https://image.tmdb.org/t/p/w500/kN0ZKAhZX0yPDyD8jg6cd0QJyKH.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39400218",
+   "type": "movie",
+   "name": "Cerita Lila",
+   "poster": "https://image.tmdb.org/t/p/w500/80CcJdrV3ewqPawFMAFGIrldgR5.jpg",
+   "description": "Lila, arwah seorang gadis kecil yang masih terikat pada masa lalunya, terus mencari saudari kembarnya yang hilang, Lili. Kehidupannya berubah saat Nia dan ibunya, Tari, pindah ke rumah tempat Lila berada.  Persahabatan yang terjalin antara Lila dan Nia membawa mereka pada pencarian yang perlahan membuka rahasia kelam yang lama terkubur.  Ketika kehadiran sosok Rahma mulai mengancam keselamatan mereka, Nia meminta bantuan Sara Wijayanto dan Wisnu untuk mengungkap kebenaran di balik tragedi masa lalu.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33571304",
+   "type": "movie",
+   "name": "Garuda Di Dadaku",
+   "poster": "https://image.tmdb.org/t/p/w500/9HD51PdRXC8prfTIu6qyp6hVPFT.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt34663597",
+   "type": "movie",
+   "name": "Monster Pabrik Rambut",
+   "poster": "https://image.tmdb.org/t/p/w500/fiapXpPfhW3Uqjj0jMIVtaAdGRc.jpg",
+   "description": "PUTRI (Rachel Amanda) kehilangan ibunya, yang mati setelah beberapa hari tak tidur karena bekerja siang dan malam. Menurut MARYATI (Didik Nini Thowok), pemilik pabrik, ibunya mati bunuh diri. Awalnya ia percaya, tapi IDA (Lutesha), adiknya, mengatakan bahwa ibu mereka mati karena kesurupan. Untuk membuktikan omongannya, Ida memutuskan untuk lembur, tak tidur berhari-hari, demi melihat sendiri sosok hitam yang merebut tubuh ibunya. BONA (Iqbaal Ramadhan), adik bungsu mereka, memiliki kemampuan spesial. Ia mampu meregenerasi bagian tubuhnya. Sosok hitam berhasil menyandera Bona. Mampukah Putri dan Ida menyelamatkan Bona?",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39059815",
+   "type": "movie",
+   "name": "Badut Gendong",
+   "poster": "https://image.tmdb.org/t/p/w500/kIAltyOVZFIRFFFgBUBABb0HyF7.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37498793",
+   "type": "movie",
+   "name": "Children of Heaven",
+   "poster": "https://image.tmdb.org/t/p/w500/1CikgOvtSbCeqhCCUJ53NKJe5pc.jpg",
+   "description": "Ali (Jared Ali) dan Zahra (Humairah Jahra), sepasang kakak-beradik yang hidup di bawah garis kemiskinan, terpaksa bergantian menggunakan sepasang sepatu untuk bersekolah setelah sepatu Zahra hilang. Demi menjaga rahasia itu dari orang tuanya, Ali mengikuti lomba lari dengan satu harapan sederhana: memenangkan sepasang sepatu untuk adiknya.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39213727",
+   "type": "movie",
+   "name": "Semua Akan Baik-Baik Saja",
+   "poster": "https://image.tmdb.org/t/p/w500/wWM8EqNeEfIVnqfQ3FLTYbTZO1K.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38497679",
+   "type": "movie",
+   "name": "Tumbal Proyek",
+   "poster": "https://image.tmdb.org/t/p/w500/wdOa8jWX8u1YNSlWyRvoNCc9y7S.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt40597162",
+   "type": "movie",
+   "name": "'Ain",
+   "poster": "https://image.tmdb.org/t/p/w500/6KpPmKMrwjJgSVXqCem5X3xWiZe.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt41178575",
+   "type": "movie",
+   "name": "Kupeluk Kamu Selamanya",
+   "poster": "https://image.tmdb.org/t/p/w500/uMVIAjupLamc8tnc0uv7gk4Hz4c.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38873792",
+   "type": "movie",
+   "name": "Dilan ITB 1997",
+   "poster": "https://image.tmdb.org/t/p/w500/petyKATP9csA38xHWyyJqW1x7Vz.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38221401",
+   "type": "movie",
+   "name": "Ikatan Darah",
+   "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33349816",
+   "type": "movie",
+   "name": "Kupilih Jalur Langit",
+   "poster": "https://image.tmdb.org/t/p/w500/tOQ9sWTkq0Yq0eCSj6KrD7NIBix.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31382021",
+   "type": "movie",
+   "name": "Para Perasuk",
+   "poster": "https://image.tmdb.org/t/p/w500/ipyK7A2rXwcnHXGVWGK9iJDDT8h.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39921004",
+   "type": "movie",
+   "name": "Tiba Tiba Setan",
+   "poster": "https://image.tmdb.org/t/p/w500/ojERAje2AcmQO8o0mldUgnHDXUi.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt9000310",
+   "type": "movie",
+   "name": "Ghost in the Cell",
+   "poster": "https://image.tmdb.org/t/p/w500/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt40110177",
+   "type": "movie",
+   "name": "Ayah, Ini Arahnya Ke Mana, Ya?",
+   "poster": "https://image.tmdb.org/t/p/w500/oQbytInaVqNS7G7S7xXDC0MQ6xn.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39292550",
+   "type": "movie",
+   "name": "Tunggu Aku Sukses Nanti",
+   "poster": "https://image.tmdb.org/t/p/w500/jtU7WqfnpWGkjTvzJyZD2H6jSp1.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt27411060",
+   "type": "movie",
+   "name": "Suzzanna: Santet Dosa di Atas Dosa",
+   "poster": "https://image.tmdb.org/t/p/w500/aNRfWMwoCbOEr78q0rR6YJw949m.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38607663",
+   "type": "movie",
+   "name": "Na Willa",
+   "poster": "https://image.tmdb.org/t/p/w500/lz874WBix857NH2UpUC9oCOwRCx.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37561346",
+   "type": "movie",
+   "name": "Senin Harga Naik",
+   "poster": "https://image.tmdb.org/t/p/w500/5Bd481QTNGmWVZ0NGSvjpENkGGe.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31078765",
+   "type": "movie",
+   "name": "Pelangi di Mars",
+   "poster": "https://image.tmdb.org/t/p/w500/mVHOCDUYfgPwDhC5TXArwhLnbrS.jpg",
+   "description": "Kisah tentang perjuangan seorang anak dalam menghadapi tantangan hidup dan mengejar mimpi-mimpinya, yang dianalogikan seperti mencari pelangi di tempat yang mustahil (Mars). Film ini mengeksplorasi tema harapan, keluarga, dan keteguhan hati di tengah kesulitan.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt11572502",
+   "type": "movie",
+   "name": "Danur: The Last Chapter",
+   "poster": "https://image.tmdb.org/t/p/w500/5AeiKN5nbjKsfUEKZwXiQczkpuV.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt29941083",
+   "type": "movie",
+   "name": "Setan Alas!",
+   "poster": "https://image.tmdb.org/t/p/w500/iqr2HSY0NC3U0x5t9M5RRAnmr3i.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt28521744",
+   "type": "movie",
+   "name": "Air Mata Buaya",
+   "poster": "https://image.tmdb.org/t/p/w500/inq1DjkhGgayMgu0oVx5cfGeT5w.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39375930",
+   "type": "movie",
+   "name": "Balas Budi",
+   "poster": "https://image.tmdb.org/t/p/w500/uhlevtxduqBkZBLenZrYvgug5oJ.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39240255",
+   "type": "movie",
+   "name": "Surat untuk Masa Mudaku",
+   "poster": "https://image.tmdb.org/t/p/w500/xxwgHtSCcUeo21jwui1i2KYKhr9.jpg",
+   "description": "Di sebuah panti asuhan, seorang remaja pemberontak dan pengurus pendiam tanpa diduga menjadi sahabat, saat mereka berusaha untuk berdamai dengan masa lalu penuh luka.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38607528",
+   "type": "movie",
+   "name": "Kafir: Gerbang Sukma",
+   "poster": "https://image.tmdb.org/t/p/w500/vmggNXdqYLql6rUYR96r0YjnL6U.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38453321",
+   "type": "movie",
+   "name": "Tuhan, Benarkah Kau Mendengarku?",
+   "poster": "https://image.tmdb.org/t/p/w500/i2oVUnQ5cQweC9tyTRtSRaNVuo1.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33023772",
+   "type": "movie",
+   "name": "Kuyank",
+   "poster": "https://image.tmdb.org/t/p/w500/lsOxkzlXVU2Tw3PqbjjJFvg0PJi.jpg",
+   "description": "Rusmiati tak kunjung memiliki anak setelah bertahun-tahun menikah dengan Badri. Lantaran takut ditinggalkan oleh sang suami, dia nekat mempelajari ilmu hitam bernama kuyang agar selalu tampil cantik dan memesona. Sayangnya yang dipelajari Rusmiati berbuah petaka ketika efek dari ilmu itu malah meneror dan membuat nyawa warga desa melayang. Mau tak mau Rusmiati harus pun mempertanggungjawabkan atas apa yang terjadi dan bagaimana nasib Badri sebagai seorang suami yang harus menyelamatkan Rusmiati dari ilmu kuyangnya tersebut ?.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39018561",
+   "type": "movie",
+   "name": "Sengkolo: Petaka Satu Suro",
+   "poster": "https://image.tmdb.org/t/p/w500/aIUwa380i4HNaLyQFfzHjP9WZlN.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  }
+ ]
+}
