@@ -9,20 +9,20 @@
    "releaseInfo": "2007"
   },
   {
-   "id": "tt0343247",
-   "type": "series",
-   "name": "Bidadari",
-   "poster": "https://image.tmdb.org/t/p/w500/1IJQwL0dud4ZQgGP1TB1dryaDYr.jpg",
-   "description": "",
-   "releaseInfo": "2000"
-  },
-  {
    "id": "tt14631244",
    "type": "series",
    "name": "Wedding Agreement: The Series",
    "poster": "https://image.tmdb.org/t/p/w500/8HjY3BZTWvaCwBIHimKe7ZR0SQs.jpg",
    "description": "",
    "releaseInfo": "2022"
+  },
+  {
+   "id": "tt0343247",
+   "type": "series",
+   "name": "Bidadari",
+   "poster": "https://image.tmdb.org/t/p/w500/1IJQwL0dud4ZQgGP1TB1dryaDYr.jpg",
+   "description": "",
+   "releaseInfo": "2000"
   },
   {
    "id": "tt14011910",
@@ -33,19 +33,19 @@
    "releaseInfo": "2021"
   },
   {
-   "id": "tt21962590",
-   "type": "series",
-   "name": "Joko Anwar's Nightmares and Daydreams",
-   "poster": "https://image.tmdb.org/t/p/w500/lEn6tQQzUPzXw0Jn2foySOaBM6F.jpg",
-   "description": "Kisah-kisah fenomena fiksi ilmiah supernatural terungkap dalam koleksi tujuh cerita mencengangkan yang saling terkait buah imajinasi sang penulis-sutradara, Joko Anwar.",
-   "releaseInfo": "2024"
-  },
-  {
    "id": "tt32020944",
    "type": "series",
    "name": "Zona Merah",
    "poster": "https://image.tmdb.org/t/p/w500/pIZEWFjgrCsY0DiAK2geUL8G7XV.jpg",
    "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt21962590",
+   "type": "series",
+   "name": "Joko Anwar's Nightmares and Daydreams",
+   "poster": "https://image.tmdb.org/t/p/w500/lEn6tQQzUPzXw0Jn2foySOaBM6F.jpg",
+   "description": "Kisah-kisah fenomena fiksi ilmiah supernatural terungkap dalam koleksi tujuh cerita mencengangkan yang saling terkait buah imajinasi sang penulis-sutradara, Joko Anwar.",
    "releaseInfo": "2024"
   },
   {
@@ -57,28 +57,12 @@
    "releaseInfo": "2018"
   },
   {
-   "id": "tt13376972",
-   "type": "series",
-   "name": "Imperfect: The Series",
-   "poster": "https://image.tmdb.org/t/p/w500/cOaAGsFukBMkkwSBi8diWe8Ktjn.jpg",
-   "description": "Serial ini mengambil latar setahun sebelum film Imperfect. Ketika itu Dika belum berjumpa dengan Rara, dan tengah mengerjakan project fotografi di luar kota. Benang merah konflik ada di kisah cinta Neti. Sepanjang musim, kita juga akan menyuguhkan berbagai pernak-pernik seperti upaya Maria beradaptasi dengan Jakarta, Endah si tumpuan keluarga yang dilamar pejabat kampung, dan Prita yang selalu bersitegang dengan adiknya yang selebgram KW.",
-   "releaseInfo": "2021"
-  },
-  {
    "id": "tt14607208",
    "type": "series",
    "name": "Suami Suami Masa Kini",
    "poster": "https://image.tmdb.org/t/p/w500/wTN4LqNVsvAXMErX6Z23FeotQRI.jpg",
    "description": "",
    "releaseInfo": "2022"
-  },
-  {
-   "id": "tt15096498",
-   "type": "series",
-   "name": "Antares",
-   "poster": "https://image.tmdb.org/t/p/w500/yFjBO6eLLn1Fe0v3c4mqL7K6yoJ.jpg",
-   "description": "Zea, gadis cantik namun misterius, berhasil merebut perhatian Ares, ketua Calderioz yang ia curigai sebagai dalang di balik kecelakaan sang kakak, Eros. Keadaan berubah rumit ketika keduanya jatuh cinta, dengan rahasia yang masing-masing simpan.",
-   "releaseInfo": "2021"
   },
   {
    "id": "tt39018552",
@@ -97,14 +81,6 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt37544040",
-   "type": "series",
-   "name": "Ipar Adalah Maut: The Series",
-   "poster": "https://image.tmdb.org/t/p/w500/kr6FlDn5ce4HArzCaicqsDRvDO6.jpg",
-   "description": "\"Kisah tentang pernikahan yang tampaknya sempurna, namun mulai hancur ketika godaan dan pengkhianatan masuk ke dalam rumah tangga. Aris, seorang suami yang terlihat setia, diam-diam terlibat hubungan terlarang dengan adik iparnya sendiri. Apa yang awalnya hanya tatapan tersembunyi dan momen curi-curi, segera berkembang menjadi perselingkuhan berbahaya yang mengancam menghancurkan bukan hanya pernikahan, tetapi juga ikatan keluarga.\n\nSaat rahasia terungkap dan kebohongan semakin menumpuk, cinta berubah menjadi obsesi, kepercayaan menjadi kecurigaan, dan kesetiaan menjadi pengkhianatan. Ipar Adalah Maut adalah drama yang menggugah tentang hasrat, tipu daya, dan konsekuensi menghancurkan dari melanggar batas-batas yang seharusnya tidak pernah dilanggar.\"",
-   "releaseInfo": "2025"
-  },
-  {
    "id": "tt9545904",
    "type": "series",
    "name": "Cek Toko Sebelah: The Series",
@@ -113,28 +89,12 @@
    "releaseInfo": "2018"
   },
   {
-   "id": "tt0343289",
+   "id": "tt13376972",
    "type": "series",
-   "name": "Panji Manusia Millenium",
-   "poster": "https://image.tmdb.org/t/p/w500/4Uh1uSAGh8dUqo0SajFy4wREpwa.jpg",
-   "description": "",
-   "releaseInfo": "1999"
-  },
-  {
-   "id": "tt16676408",
-   "type": "series",
-   "name": "Teluh Darah",
-   "poster": "https://image.tmdb.org/t/p/w500/1iZ6iRpPTlaSEEBFVITV0Ce8ge4.jpg",
-   "description": "",
-   "releaseInfo": "2023"
-  },
-  {
-   "id": "tt9546028",
-   "type": "series",
-   "name": "Malam Minggu Miko",
-   "poster": "https://image.tmdb.org/t/p/w500/wQPbUvU4IifuDmNDDVHOJQq6RbJ.jpg",
-   "description": "",
-   "releaseInfo": "2012"
+   "name": "Imperfect: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/cOaAGsFukBMkkwSBi8diWe8Ktjn.jpg",
+   "description": "Serial ini mengambil latar setahun sebelum film Imperfect. Ketika itu Dika belum berjumpa dengan Rara, dan tengah mengerjakan project fotografi di luar kota. Benang merah konflik ada di kisah cinta Neti. Sepanjang musim, kita juga akan menyuguhkan berbagai pernak-pernik seperti upaya Maria beradaptasi dengan Jakarta, Endah si tumpuan keluarga yang dilamar pejabat kampung, dan Prita yang selalu bersitegang dengan adiknya yang selebgram KW.",
+   "releaseInfo": "2021"
   },
   {
    "id": "tt26250926",
@@ -145,6 +105,38 @@
    "releaseInfo": "2023"
   },
   {
+   "id": "tt37544040",
+   "type": "series",
+   "name": "Ipar Adalah Maut: The Series",
+   "poster": "https://image.tmdb.org/t/p/w500/kr6FlDn5ce4HArzCaicqsDRvDO6.jpg",
+   "description": "\"Kisah tentang pernikahan yang tampaknya sempurna, namun mulai hancur ketika godaan dan pengkhianatan masuk ke dalam rumah tangga. Aris, seorang suami yang terlihat setia, diam-diam terlibat hubungan terlarang dengan adik iparnya sendiri. Apa yang awalnya hanya tatapan tersembunyi dan momen curi-curi, segera berkembang menjadi perselingkuhan berbahaya yang mengancam menghancurkan bukan hanya pernikahan, tetapi juga ikatan keluarga.\n\nSaat rahasia terungkap dan kebohongan semakin menumpuk, cinta berubah menjadi obsesi, kepercayaan menjadi kecurigaan, dan kesetiaan menjadi pengkhianatan. Ipar Adalah Maut adalah drama yang menggugah tentang hasrat, tipu daya, dan konsekuensi menghancurkan dari melanggar batas-batas yang seharusnya tidak pernah dilanggar.\"",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt22028744",
+   "type": "series",
+   "name": "Klub Kecanduan Mantan",
+   "poster": "https://image.tmdb.org/t/p/w500/fuu4fG3d1DtxzgmVnV5FMwhXkM8.jpg",
+   "description": "",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt15096498",
+   "type": "series",
+   "name": "Antares",
+   "poster": "https://image.tmdb.org/t/p/w500/yFjBO6eLLn1Fe0v3c4mqL7K6yoJ.jpg",
+   "description": "Zea, gadis cantik namun misterius, berhasil merebut perhatian Ares, ketua Calderioz yang ia curigai sebagai dalang di balik kecelakaan sang kakak, Eros. Keadaan berubah rumit ketika keduanya jatuh cinta, dengan rahasia yang masing-masing simpan.",
+   "releaseInfo": "2021"
+  },
+  {
+   "id": "tt0343289",
+   "type": "series",
+   "name": "Panji Manusia Millenium",
+   "poster": "https://image.tmdb.org/t/p/w500/4Uh1uSAGh8dUqo0SajFy4wREpwa.jpg",
+   "description": "",
+   "releaseInfo": "1999"
+  },
+  {
    "id": "tt18312690",
    "type": "series",
    "name": "My Nerd Girl",
@@ -153,12 +145,20 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt11911880",
+   "id": "tt16676408",
    "type": "series",
-   "name": "Pretty Little Liars",
-   "poster": "https://image.tmdb.org/t/p/w500/6wrUL1boBJIRlgwdmFKOlbhllDh.jpg",
-   "description": "Bertempat di sebuah kota fiksi bernama Amerta di Bali, diceritakan bahwa ada empat mahasiswi yang persahabatannya menjadi retak ketika Alissa, sahabat mereka yang populer dan paling berpengaruh, dinyatakan hilang secara misterius. Satu tahun kemudian, Hanna, Ema, Sabrina dan Aria kembali berteman, disaat masing-masing dari mereka mulai menerima pesan-pesan singkat dari seseorang yang misterius bernama \"A\", yang mengancam akan membuka rahasia-rahasia gelap mereka.",
-   "releaseInfo": "2020"
+   "name": "Teluh Darah",
+   "poster": "https://image.tmdb.org/t/p/w500/1iZ6iRpPTlaSEEBFVITV0Ce8ge4.jpg",
+   "description": "",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt21249134",
+   "type": "series",
+   "name": "Yang Hilang Dalam Cinta",
+   "poster": "https://image.tmdb.org/t/p/w500/6IwLZFAGu4o1JRg5iV2H37sOvsu.jpg",
+   "description": "Saat mempersiapkan pernikahannya, Dara tiba-tiba menghilang. Satria adalah satu-satunya yang bisa melihat, menyentuh, atau berbicara dengannya.",
+   "releaseInfo": "2022"
   },
   {
    "id": "tt21022974",
@@ -169,20 +169,28 @@
    "releaseInfo": "2022"
   },
   {
-   "id": "tt34941905",
+   "id": "tt9546028",
    "type": "series",
-   "name": "Bad Guys",
-   "poster": "https://image.tmdb.org/t/p/w500/hAe6Br8rNGS9fyuR5xlDj2wwTfL.jpg",
+   "name": "Malam Minggu Miko",
+   "poster": "https://image.tmdb.org/t/p/w500/wQPbUvU4IifuDmNDDVHOJQq6RbJ.jpg",
    "description": "",
-   "releaseInfo": "2025"
+   "releaseInfo": "2012"
   },
   {
-   "id": "tt26749347",
+   "id": "tt21279114",
    "type": "series",
-   "name": "Induk Gajah",
-   "poster": "https://image.tmdb.org/t/p/w500/spQXDA67ovpJrP82FsJgxsqE9Vi.jpg",
-   "description": "",
+   "name": "Gadis Kretek",
+   "poster": "https://image.tmdb.org/t/p/w500/bGn7dGysvut3RzbwcTupisAYElN.jpg",
+   "description": "Perjalanan cinta dan penemuan jati diri seorang perajin berbakat dimulai saat ia menentang tradisi industri rokok kretek di Indonesia pada tahun 1960-an.",
    "releaseInfo": "2023"
+  },
+  {
+   "id": "tt11911880",
+   "type": "series",
+   "name": "Pretty Little Liars",
+   "poster": "https://image.tmdb.org/t/p/w500/6wrUL1boBJIRlgwdmFKOlbhllDh.jpg",
+   "description": "Bertempat di sebuah kota fiksi bernama Amerta di Bali, diceritakan bahwa ada empat mahasiswi yang persahabatannya menjadi retak ketika Alissa, sahabat mereka yang populer dan paling berpengaruh, dinyatakan hilang secara misterius. Satu tahun kemudian, Hanna, Ema, Sabrina dan Aria kembali berteman, disaat masing-masing dari mereka mulai menerima pesan-pesan singkat dari seseorang yang misterius bernama \"A\", yang mengancam akan membuka rahasia-rahasia gelap mereka.",
+   "releaseInfo": "2020"
   }
  ]
 }

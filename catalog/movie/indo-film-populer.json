@@ -17,14 +17,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt2265171",
-   "type": "movie",
-   "name": "The Raid 2: Berandal",
-   "poster": "https://image.tmdb.org/t/p/w500/lg1BAePpvPJc8VnPx3XPS44X3OU.jpg",
-   "description": "RAMA (Iko Uwais) adalah seorang polisi baru yang meninggalkan ISA, istrinya yang tengah hamil tua untuk melakukan tugas berbahaya. Setelah berhasil mempertahankan dirinya dari 30 lantai apartemen milik raja gembong narkotik TAMA, RAMA direkrut oleh BUNAWAR, kepala polisi yang dikenal jujur dan mempunyai reputasi yang bersih, sebagai polisi yang menyamar.",
-   "releaseInfo": "2014"
-  },
-  {
    "id": "tt1899353",
    "type": "movie",
    "name": "The Raid",
@@ -33,12 +25,12 @@
    "releaseInfo": "2012"
   },
   {
-   "id": "tt6116856",
+   "id": "tt2265171",
    "type": "movie",
-   "name": "The Night Comes For Us",
-   "poster": "https://image.tmdb.org/t/p/w500/8lI1p5cPqgXN2qrKZrmI3mhKBfs.jpg",
-   "description": "Seorang tukang pukul bernama Ito (Joe Taslim) kembali ke keluarga kriminalnya di Jakarta setelah bekerja dengan sebuah Triad Asia Tenggara yang kejam. Dia terperangkap dalam sebuah intrik pengkhianatan dan kekacauan saat Triad tersebut memulai sebuah kampanye berdarah untuk ekspansi teritorial mereka.",
-   "releaseInfo": "2018"
+   "name": "The Raid 2: Berandal",
+   "poster": "https://image.tmdb.org/t/p/w500/lg1BAePpvPJc8VnPx3XPS44X3OU.jpg",
+   "description": "RAMA (Iko Uwais) adalah seorang polisi baru yang meninggalkan ISA, istrinya yang tengah hamil tua untuk melakukan tugas berbahaya. Setelah berhasil mempertahankan dirinya dari 30 lantai apartemen milik raja gembong narkotik TAMA, RAMA direkrut oleh BUNAWAR, kepala polisi yang dikenal jujur dan mempunyai reputasi yang bersih, sebagai polisi yang menyamar.",
+   "releaseInfo": "2014"
   },
   {
    "id": "tt28349451",
@@ -49,28 +41,20 @@
    "releaseInfo": "2024"
   },
   {
-   "id": "tt29899715",
-   "type": "movie",
-   "name": "Lembayung",
-   "poster": "https://image.tmdb.org/t/p/w500/5x9LrW0yvtt6S3XovIQHgXfYvLL.jpg",
-   "description": "Pica (Taskya Namya) dan Arum (Yasamin Jasem), mahasiswi keperawatan, menjalani masa PKL di Klinik Lembayung yang baru dibuka kembali setelah lama ditutup karena kasus bunuh diri. Suatu malam, pasien misterius yang menyeramkan, berambut panjang muncul di poli gigi, membuat Pica dan Arum sangat ketakutan. Sosok itu terus menghantui mereka hingga terbawa ke mimpi Arum. Peristiwa janggal mulai terjadi, diikuti dengan runutan kejadian tragis di Klinik Lembayung. Saat Arum kerasukan, Pica berusaha mengungkap misteri Klinik Lembayung sebelum sahabatnya menjadi korban berikutnya.",
-   "releaseInfo": "2024"
-  },
-  {
-   "id": "tt39073352",
-   "type": "movie",
-   "name": "Pulang Kampung",
-   "poster": "https://image.tmdb.org/t/p/w500/wsipU0tvTmrSTsBh7pe6r8pk58z.jpg",
-   "description": "Dalam rangka menjadi Caleg sesuai perintah ayahnya, Daniel, pemuda Batak kelahiran Jakarta, terpaksa pulang kampung untuk belajar budaya Batak ditemani Uli, sepupunya yang tinggal di Danau Toba. Masalah muncul ketika Daniel ternyata bukan cuma jatuh cinta pada budaya Batak, tapi juga pada Uli.",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt38221401",
    "type": "movie",
    "name": "Ikatan Darah",
    "poster": "https://image.tmdb.org/t/p/w500/lF9amilOGIudUIq6NgDnz2YrPPa.jpg",
    "description": "",
    "releaseInfo": "2026"
+  },
+  {
+   "id": "tt6116856",
+   "type": "movie",
+   "name": "The Night Comes For Us",
+   "poster": "https://image.tmdb.org/t/p/w500/8lI1p5cPqgXN2qrKZrmI3mhKBfs.jpg",
+   "description": "Seorang tukang pukul bernama Ito (Joe Taslim) kembali ke keluarga kriminalnya di Jakarta setelah bekerja dengan sebuah Triad Asia Tenggara yang kejam. Dia terperangkap dalam sebuah intrik pengkhianatan dan kekacauan saat Triad tersebut memulai sebuah kampanye berdarah untuk ekspansi teritorial mereka.",
+   "releaseInfo": "2018"
   },
   {
    "id": "tt43460667",
@@ -81,12 +65,36 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt38497679",
+   "id": "tt39073352",
    "type": "movie",
-   "name": "Tumbal Proyek",
-   "poster": "https://image.tmdb.org/t/p/w500/wdOa8jWX8u1YNSlWyRvoNCc9y7S.jpg",
+   "name": "Pulang Kampung",
+   "poster": "https://image.tmdb.org/t/p/w500/wsipU0tvTmrSTsBh7pe6r8pk58z.jpg",
+   "description": "Dalam rangka menjadi Caleg sesuai perintah ayahnya, Daniel, pemuda Batak kelahiran Jakarta, terpaksa pulang kampung untuk belajar budaya Batak ditemani Uli, sepupunya yang tinggal di Danau Toba. Masalah muncul ketika Daniel ternyata bukan cuma jatuh cinta pada budaya Batak, tapi juga pada Uli.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt29899715",
+   "type": "movie",
+   "name": "Lembayung",
+   "poster": "https://image.tmdb.org/t/p/w500/5x9LrW0yvtt6S3XovIQHgXfYvLL.jpg",
+   "description": "Pica (Taskya Namya) dan Arum (Yasamin Jasem), mahasiswi keperawatan, menjalani masa PKL di Klinik Lembayung yang baru dibuka kembali setelah lama ditutup karena kasus bunuh diri. Suatu malam, pasien misterius yang menyeramkan, berambut panjang muncul di poli gigi, membuat Pica dan Arum sangat ketakutan. Sosok itu terus menghantui mereka hingga terbawa ke mimpi Arum. Peristiwa janggal mulai terjadi, diikuti dengan runutan kejadian tragis di Klinik Lembayung. Saat Arum kerasukan, Pica berusaha mengungkap misteri Klinik Lembayung sebelum sahabatnya menjadi korban berikutnya.",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt43678558",
+   "type": "movie",
+   "name": "3726 MDPL",
+   "poster": "https://image.tmdb.org/t/p/w500/pYmcnFIcUpRTupl3iznoVDFBSYV.jpg",
    "description": "",
    "releaseInfo": "2026"
+  },
+  {
+   "id": "tt28857853",
+   "type": "movie",
+   "name": "Vina: Sebelum 7 Hari",
+   "poster": "https://image.tmdb.org/t/p/w500/j1xUlKVa8rS1c2mi0cZsjUSJ6G4.jpg",
+   "description": "Jenazah Almarhumah Vina (Nayla Purnama) yang ditemukan di flyover Cirebon dianggap mengalami kecelakaan motor tunggal. Nenek Vina (Lydia Kandou) curiga karena tubuh Vina remuk tak wajar namun tak punya cukup bukti untuk menolak berita acara. Vina merasuki tubuh sahabatnya Linda (Gisellma Firmansyah), Ia hanya punya waktu sebelum 7 hari usai kematiannya untuk mengungkap kebenaran yang menyakitkan. Alfatihah.",
+   "releaseInfo": "2024"
   },
   {
    "id": "tt32643830",
@@ -95,6 +103,30 @@
    "poster": "https://image.tmdb.org/t/p/w500/qD8RChlG2mqvIwGFxq7xNR4sa8s.jpg",
    "description": "Ramuan jamu memicu kemunculan para zombi di suatu desa. Sebuah keluarga yang tak akur harus bersatu dan berjuang untuk bertahan hidup saat kampung halaman mereka hancur.",
    "releaseInfo": "2025"
+  },
+  {
+   "id": "tt39400218",
+   "type": "movie",
+   "name": "Cerita Lila",
+   "poster": "https://image.tmdb.org/t/p/w500/80CcJdrV3ewqPawFMAFGIrldgR5.jpg",
+   "description": "Lila, arwah seorang gadis kecil yang masih terikat pada masa lalunya, terus mencari saudari kembarnya yang hilang, Lili. Kehidupannya berubah saat Nia dan ibunya, Tari, pindah ke rumah tempat Lila berada.  Persahabatan yang terjalin antara Lila dan Nia membawa mereka pada pencarian yang perlahan membuka rahasia kelam yang lama terkubur.  Ketika kehadiran sosok Rahma mulai mengancam keselamatan mereka, Nia meminta bantuan Sara Wijayanto dan Wisnu untuk mengungkap kebenaran di balik tragedi masa lalu.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt5147214",
+   "type": "movie",
+   "name": "Headshot",
+   "poster": "https://image.tmdb.org/t/p/w500/4990rVpTAWkXAHtOs5Nrvc1BtUy.jpg",
+   "description": "Pemuda misterius bangun tersentak dari keadaan koma selama berbulan-bulan, dirawat hingga pulih oleh seorang murid kedokteran bernama Ailin ketika ditemukan sekarat dengan sebuah luka tembakan di kepala. Seperti sebuah kelahiran baru dan, menyadari pemuda ini telah kehilangan ingatan dan indentitas dirinya, Ailin menamakan pemuda tersebut Ishmael.",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt7076834",
+   "type": "movie",
+   "name": "Pengabdi Setan",
+   "poster": "https://image.tmdb.org/t/p/w500/xTWgncjZOrMmSjaEwA3DLOxaqf0.jpg",
+   "description": "Setelah sakit aneh selama tiga tahun, Ibu akhirnya meninggal dunia. Bapak lalu memutuskan untuk bekerja di luar kota meninggalkan anak-anak. Tak lama kemudian, anak-anak merasa bahwa Ibu kembali berada di rumah. Situasi menjadi mencekam ketika mereka mengetahui bahwa Ibu datang bukan sekadar untuk menjenguk, melainkan untuk menjemput mereka.",
+   "releaseInfo": "2017"
   },
   {
    "id": "tt39073191",
@@ -113,11 +145,11 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt39400218",
+   "id": "tt38497679",
    "type": "movie",
-   "name": "Cerita Lila",
-   "poster": "https://image.tmdb.org/t/p/w500/80CcJdrV3ewqPawFMAFGIrldgR5.jpg",
-   "description": "Lila, arwah seorang gadis kecil yang masih terikat pada masa lalunya, terus mencari saudari kembarnya yang hilang, Lili. Kehidupannya berubah saat Nia dan ibunya, Tari, pindah ke rumah tempat Lila berada.  Persahabatan yang terjalin antara Lila dan Nia membawa mereka pada pencarian yang perlahan membuka rahasia kelam yang lama terkubur.  Ketika kehadiran sosok Rahma mulai mengancam keselamatan mereka, Nia meminta bantuan Sara Wijayanto dan Wisnu untuk mengungkap kebenaran di balik tragedi masa lalu.",
+   "name": "Tumbal Proyek",
+   "poster": "https://image.tmdb.org/t/p/w500/wdOa8jWX8u1YNSlWyRvoNCc9y7S.jpg",
+   "description": "",
    "releaseInfo": "2026"
   },
   {
@@ -129,22 +161,6 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt27246088",
-   "type": "movie",
-   "name": "Hamka: Awal Mula Vol. 3",
-   "poster": "https://image.tmdb.org/t/p/w500/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg",
-   "description": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt7076834",
-   "type": "movie",
-   "name": "Pengabdi Setan",
-   "poster": "https://image.tmdb.org/t/p/w500/xTWgncjZOrMmSjaEwA3DLOxaqf0.jpg",
-   "description": "Setelah sakit aneh selama tiga tahun, Ibu akhirnya meninggal dunia. Bapak lalu memutuskan untuk bekerja di luar kota meninggalkan anak-anak. Tak lama kemudian, anak-anak merasa bahwa Ibu kembali berada di rumah. Situasi menjadi mencekam ketika mereka mengetahui bahwa Ibu datang bukan sekadar untuk menjenguk, melainkan untuk menjemput mereka.",
-   "releaseInfo": "2017"
-  },
-  {
    "id": "tt39059815",
    "type": "movie",
    "name": "Badut Gendong",
@@ -153,106 +169,10 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt33349807",
+   "id": "tt27246088",
    "type": "movie",
-   "name": "Pabrik Gula",
-   "poster": "https://image.tmdb.org/t/p/w500/nwmR5EL5m8tcPBud6OwUyt8p5z1.jpg",
-   "description": "Sekelompok buruh musiman yang datang ke sebuah pabrik gula tua di pedesaan untuk bekerja selama musim panen. Namun, mereka tidak mengetahui apa rahasia di balik pabrik gula tersebut.",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt28857853",
-   "type": "movie",
-   "name": "Vina: Sebelum 7 Hari",
-   "poster": "https://image.tmdb.org/t/p/w500/j1xUlKVa8rS1c2mi0cZsjUSJ6G4.jpg",
-   "description": "Jenazah Almarhumah Vina (Nayla Purnama) yang ditemukan di flyover Cirebon dianggap mengalami kecelakaan motor tunggal. Nenek Vina (Lydia Kandou) curiga karena tubuh Vina remuk tak wajar namun tak punya cukup bukti untuk menolak berita acara. Vina merasuki tubuh sahabatnya Linda (Gisellma Firmansyah), Ia hanya punya waktu sebelum 7 hari usai kematiannya untuk mengungkap kebenaran yang menyakitkan. Alfatihah.",
-   "releaseInfo": "2024"
-  },
-  {
-   "id": "tt9000302",
-   "type": "movie",
-   "name": "Perempuan Tanah Jahanam",
-   "poster": "https://image.tmdb.org/t/p/w500/tAYHRuKxNa4arD32YTmDT1j46Mi.jpg",
-   "description": "Seorang operator pintu tol pergi ke kampung leluhurnya dengan harapan mendapatkan harta warisan, hingga akhirnya ia menemukan fakta yang meresahkan tentang masa lalunya.",
-   "releaseInfo": "2019"
-  },
-  {
-   "id": "tt5147214",
-   "type": "movie",
-   "name": "Headshot",
-   "poster": "https://image.tmdb.org/t/p/w500/4990rVpTAWkXAHtOs5Nrvc1BtUy.jpg",
-   "description": "Pemuda misterius bangun tersentak dari keadaan koma selama berbulan-bulan, dirawat hingga pulih oleh seorang murid kedokteran bernama Ailin ketika ditemukan sekarat dengan sebuah luka tembakan di kepala. Seperti sebuah kelahiran baru dan, menyadari pemuda ini telah kehilangan ingatan dan indentitas dirinya, Ailin menamakan pemuda tersebut Ishmael.",
-   "releaseInfo": "2016"
-  },
-  {
-   "id": "tt43678558",
-   "type": "movie",
-   "name": "3726 MDPL",
-   "poster": "https://image.tmdb.org/t/p/w500/pYmcnFIcUpRTupl3iznoVDFBSYV.jpg",
-   "description": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt32351597",
-   "type": "movie",
-   "name": "Agak Laen: Menyala Pantiku!",
-   "poster": "https://image.tmdb.org/t/p/w500/2Jzfr9XdJ7o3TWecHUMOWoFGUXg.jpg",
-   "description": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt16915972",
-   "type": "movie",
-   "name": "Pengabdi Setan 2: Communion",
-   "poster": "https://image.tmdb.org/t/p/w500/zzpxuEXS1azwhqfvtacLtScixbS.jpg",
-   "description": "Beberapa tahun setelah berhasil menyelamatkan diri dari kejadian mengerikan yang membuat mereka kehilangan ibu dan si bungsu Ian, Rini dan adik-adiknya, Toni dan Bondi, serta Bapak tinggal di rumah susun karena percaya tinggal di rumah susun aman jika terjadi sesuatu karena ada banyak orang. Namun, mereka segera menyadari bahwa tinggal bersama banyak orang mungkin juga sangat berbahaya, jika mereka tidak sangat mengenali siapa saja yang menjadi tetangga mereka. Pada sebuah malam penuh teror, Rini dan Keluarganya harus kembali menyelamatkan diri. Tapi kali ini, mungkin sudah terlambat untuk lari.",
-   "releaseInfo": "2022"
-  },
-  {
-   "id": "tt33479839",
-   "type": "movie",
-   "name": "Pengepungan di Bukit Duri",
-   "poster": "https://image.tmdb.org/t/p/w500/tx2toda5HijndqRZXDuoGkSud8L.jpg",
-   "description": "Edwin berjanji pada kakaknya sebelum meninggal untuk menemukan anak kakaknya yang hilang. Pencarian Edwin membawanya menjadi guru di SMA Duri, sekolah untuk anak-anak bermasalah. Di sana, Edwin menghadapi murid-murid paling beringas sambil mencari keponakannya. Ketika akhirnya ia menemukan sang keponakan, kerusuhan pecah di seluruh kota dan mereka terjebak di sekolah, melawan anak-anak brutal yang kini mengincar nyawa mereka.",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt11886096",
-   "type": "movie",
-   "name": "Di Bawah Umur",
-   "poster": "https://image.tmdb.org/t/p/w500/11JIsQkfAyCmkEHdE4LiskuLNDc.jpg",
-   "description": "",
-   "releaseInfo": "2020"
-  },
-  {
-   "id": "tt36468125",
-   "type": "movie",
-   "name": "FOUFO",
-   "poster": "https://image.tmdb.org/t/p/w500/3J1fBDGQVIofbQ1aS1F60Ag1Vg2.jpg",
-   "description": "Di tengah kesulitan ekonomi di Kampung Rombeng, Muslim (Tretan Muslim), seorang pengepul rongsok keturunan Madura terdesak harus segera melunasi sisa biaya ibadah haji ibunya. Situasi berubah ketika ia menemukan bangkai UFO jatuh di pinggiran kota. Alih-alih menjual besi UFO, Muslim justru menyembunyikan UFO dan alien sekarat, lalu ia namai Foufo. Di luar dugaan, teknologi canggih Foufo berhasil menyelesaikan berbagai masalah keluarga Muslim. Namun, konflik memuncak saat tenggat waktu pelunasan haji tiba dan Foufo kehabisan energi. Muslim kini dihadapkan pada dilema krusial: memberangkatkan haji ibunya, atau membantu Foufo pulang ke kapal induknya?",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt38782610",
-   "type": "movie",
-   "name": "Munafik: Melawan Iblis",
-   "poster": "https://image.tmdb.org/t/p/w500/sXrzWnoA14DWSMUqCEY0o0CTxPg.jpg",
-   "description": "Di perjalanan pulang setelah membantu sebuah keluarga mengusir Iblis di tubuh anak mereka, Adam (Arya Saloka) seorang pengajar agama sekaligus praktisi ruqyah mengalami kecelakaan maut yang membuatnya kehilangan Aini, istrinya. Sejak saat itu ia berhenti melakukan ruqyah dan hidup dalam kesedihan berkepanjangan. Sampai suatu hari, ia diminta Anwar (Dimas Aditya) menyelamatkan Fitri (Acha Septriasa) seorang perawat sekaligus putri dari Mansur (Donny Damara), figur yang dihormati di desa tempat Adam tinggal. Adam yang awalnya menolak menemukan alasan untuk kembali melakukan ruqyah karena mengingat pesan mendiang istrinya. Namun, seiring waktu ia menemukan ada rahasia gelap di balik terror gaib yang menimpa Fitri.",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt34984721",
-   "type": "movie",
-   "name": "Tenung",
-   "poster": "https://image.tmdb.org/t/p/w500/zOKTUp2ZjzUBIZAayhOnx9QicQr.jpg",
-   "description": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt39736467",
-   "type": "movie",
-   "name": "Petaka Gunung Welirang",
-   "poster": "https://image.tmdb.org/t/p/w500/5xGB0dyoA0hpa0WtrKnqmMXvU5c.jpg",
+   "name": "Hamka: Awal Mula Vol. 3",
+   "poster": "https://image.tmdb.org/t/p/w500/qj8Z3NALhDKQFvLIuawOFbb9YGs.jpg",
    "description": "",
    "releaseInfo": "2026"
   },
@@ -265,68 +185,36 @@
    "releaseInfo": "2025"
   },
   {
-   "id": "tt27433995",
+   "id": "tt39736467",
    "type": "movie",
-   "name": "Jumbo",
-   "poster": "https://image.tmdb.org/t/p/w500/rbjTGOKWcL6xjhTMGhRN1YNejE5.jpg",
-   "description": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt13387422",
-   "type": "movie",
-   "name": "Seperti Dendam, Rindu Harus Dibayar Tuntas",
-   "poster": "https://image.tmdb.org/t/p/w500/bvjKYCDI5M0M0mIv55NUPXTzGG3.jpg",
-   "description": "",
-   "releaseInfo": "2021"
-  },
-  {
-   "id": "tt34548722",
-   "type": "movie",
-   "name": "Sore: Istri Dari Masa Depan",
-   "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
-   "description": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt32915470",
-   "type": "movie",
-   "name": "Norma: Antara Mertua dan Menantu",
-   "poster": "https://image.tmdb.org/t/p/w500/oEWtL2Rr5AuufFq57BjB7YZvLKv.jpg",
-   "description": "Norma yang baru menikah berharap pernikahannya bahagia, tanpa mengetahui bahwa suaminya diam-diam berselingkuh dengan ibunya.",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "tt38201949",
-   "type": "movie",
-   "name": "Operasi Pesta Copet",
-   "poster": "https://image.tmdb.org/t/p/w500/q6jhaPlAnzNFuvPDbDXBDbavIXE.jpg",
+   "name": "Petaka Gunung Welirang",
+   "poster": "https://image.tmdb.org/t/p/w500/5xGB0dyoA0hpa0WtrKnqmMXvU5c.jpg",
    "description": "",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt36984240",
+   "id": "tt16915972",
    "type": "movie",
-   "name": "Kitab Sijjin & Illiyyin",
-   "poster": "https://image.tmdb.org/t/p/w500/6WTcQ95kWMLBi4HtxopXUW3QIsE.jpg",
-   "description": "Saat masih kecil, Yuli menyaksikan kedua orang tuanya tewas di tangan kekuatan misterius setelah ibunya dirasuki. Dicap sebagai anak yang dikutuk dan tidak diinginkan, ia bertahan hidup dan tumbuh di bawah naungan istri ayahnya yang lain, Ambar, dan putrinya, Laras, sambil menanggung penghinaan terus-menerus. Namun, semuanya berubah saat Ambar membisikkan rahasia terakhir ke telinga Yuli. Didorong oleh rasa dendam, Yuli melakukan ritual terlarang. Saat sihir hitam itu mengakar, dunia di sekitarnya mulai terurai.",
+   "name": "Pengabdi Setan 2: Communion",
+   "poster": "https://image.tmdb.org/t/p/w500/zzpxuEXS1azwhqfvtacLtScixbS.jpg",
+   "description": "Beberapa tahun setelah berhasil menyelamatkan diri dari kejadian mengerikan yang membuat mereka kehilangan ibu dan si bungsu Ian, Rini dan adik-adiknya, Toni dan Bondi, serta Bapak tinggal di rumah susun karena percaya tinggal di rumah susun aman jika terjadi sesuatu karena ada banyak orang. Namun, mereka segera menyadari bahwa tinggal bersama banyak orang mungkin juga sangat berbahaya, jika mereka tidak sangat mengenali siapa saja yang menjadi tetangga mereka. Pada sebuah malam penuh teror, Rini dan Keluarganya harus kembali menyelamatkan diri. Tapi kali ini, mungkin sudah terlambat untuk lari.",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt9000302",
+   "type": "movie",
+   "name": "Perempuan Tanah Jahanam",
+   "poster": "https://image.tmdb.org/t/p/w500/tAYHRuKxNa4arD32YTmDT1j46Mi.jpg",
+   "description": "Seorang operator pintu tol pergi ke kampung leluhurnya dengan harapan mendapatkan harta warisan, hingga akhirnya ia menemukan fakta yang meresahkan tentang masa lalunya.",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt37534343",
+   "type": "movie",
+   "name": "Dopamin",
+   "poster": "https://image.tmdb.org/t/p/w500/aQfK1AuKEYnOsGnnBujk42y5aGg.jpg",
+   "description": "Pasangan muda yang terjerat utang dan terancam kehilangan segalanya menemukan sekoper uang misterius yang mengubah hidup mereka sekaligus menguji cinta dan moralitas mereka.",
    "releaseInfo": "2025"
-  },
-  {
-   "id": "tt31592660",
-   "type": "movie",
-   "name": "Sumala",
-   "poster": "https://image.tmdb.org/t/p/w500/jCOac0WEpCz8KyQYV0MTQ5oSwmf.jpg",
-   "description": "Tanpa sepengetahuan Soedjiman suaminya, Sulastri melakukan perjanjian dengan iblis supaya ia bisa memiliki anak. Ia melahirkan anak kembar, Kumala yang bertahan hidup dan Sumala yang meninggal. Kumala tumbuh menjadi anak yang baik hati tapi cacat fisik dan mental. Ia sering mendapat perlakuan buruk dari orang-orang sekitarnya. Suatu hari Sumala datang dari dunia kematian dan membuat perhitungan kepada mereka yang telah menyakiti Kumala.",
-   "releaseInfo": "2024"
-  },
-  {
-   "id": "tt27004148",
-   "type": "movie",
-   "name": "Siksa Kubur",
-   "poster": "https://image.tmdb.org/t/p/w500/aBNkuQxJuWiaMjgXfyoVCJC9Blc.jpg",
-   "description": "Setelah kedua orang tuanya jadi korban bom bunuh diri Sita jadi tidak percaya agama. Sejak saat itu tujuan hidup Sita hanya satu: mencari orang yang paling berdosa dan ketika orang itu meninggal Sita ingin ikut masuk ke dalam kuburannya untuk membuktikan bahwa siksa kubur tidak ada dan agama tidak nyata. Namun, tentunya ada konsekuensi yang mengerikan bagi mereka yang tak percaya.",
-   "releaseInfo": "2024"
   },
   {
    "id": "tt39073337",
@@ -337,6 +225,70 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "tt36468125",
+   "type": "movie",
+   "name": "FOUFO",
+   "poster": "https://image.tmdb.org/t/p/w500/3J1fBDGQVIofbQ1aS1F60Ag1Vg2.jpg",
+   "description": "Di tengah kesulitan ekonomi di Kampung Rombeng, Muslim (Tretan Muslim), seorang pengepul rongsok keturunan Madura terdesak harus segera melunasi sisa biaya ibadah haji ibunya. Situasi berubah ketika ia menemukan bangkai UFO jatuh di pinggiran kota. Alih-alih menjual besi UFO, Muslim justru menyembunyikan UFO dan alien sekarat, lalu ia namai Foufo. Di luar dugaan, teknologi canggih Foufo berhasil menyelesaikan berbagai masalah keluarga Muslim. Namun, konflik memuncak saat tenggat waktu pelunasan haji tiba dan Foufo kehabisan energi. Muslim kini dihadapkan pada dilema krusial: memberangkatkan haji ibunya, atau membantu Foufo pulang ke kapal induknya?",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt11886096",
+   "type": "movie",
+   "name": "Di Bawah Umur",
+   "poster": "https://image.tmdb.org/t/p/w500/11JIsQkfAyCmkEHdE4LiskuLNDc.jpg",
+   "description": "",
+   "releaseInfo": "2020"
+  },
+  {
+   "id": "tt33479839",
+   "type": "movie",
+   "name": "Pengepungan di Bukit Duri",
+   "poster": "https://image.tmdb.org/t/p/w500/tx2toda5HijndqRZXDuoGkSud8L.jpg",
+   "description": "Edwin berjanji pada kakaknya sebelum meninggal untuk menemukan anak kakaknya yang hilang. Pencarian Edwin membawanya menjadi guru di SMA Duri, sekolah untuk anak-anak bermasalah. Di sana, Edwin menghadapi murid-murid paling beringas sambil mencari keponakannya. Ketika akhirnya ia menemukan sang keponakan, kerusuhan pecah di seluruh kota dan mereka terjebak di sekolah, melawan anak-anak brutal yang kini mengincar nyawa mereka.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt27433995",
+   "type": "movie",
+   "name": "Jumbo",
+   "poster": "https://image.tmdb.org/t/p/w500/rbjTGOKWcL6xjhTMGhRN1YNejE5.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt39370903",
+   "type": "movie",
+   "name": "Secrets",
+   "poster": "https://image.tmdb.org/t/p/w500/GUku1L12A2adz2f3wzznYAEi3s.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38201949",
+   "type": "movie",
+   "name": "Operasi Pesta Copet",
+   "poster": "https://image.tmdb.org/t/p/w500/q6jhaPlAnzNFuvPDbDXBDbavIXE.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33349807",
+   "type": "movie",
+   "name": "Pabrik Gula",
+   "poster": "https://image.tmdb.org/t/p/w500/nwmR5EL5m8tcPBud6OwUyt8p5z1.jpg",
+   "description": "Sekelompok buruh musiman yang datang ke sebuah pabrik gula tua di pedesaan untuk bekerja selama musim panen. Namun, mereka tidak mengetahui apa rahasia di balik pabrik gula tersebut.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt32881480",
+   "type": "movie",
+   "name": "1 Kakak 7 Ponakan",
+   "poster": "https://image.tmdb.org/t/p/w500/xBOrUqfMyCEdfz0B6OaOs8RwAbb.jpg",
+   "description": "",
+   "releaseInfo": "2025"
+  },
+  {
    "id": "tt41825665",
    "type": "movie",
    "name": "Pengabdi Setan 3: Origin",
@@ -345,74 +297,50 @@
    "releaseInfo": "2027"
   },
   {
-   "id": "tt37498793",
+   "id": "tt32351597",
    "type": "movie",
-   "name": "Children of Heaven",
-   "poster": "https://image.tmdb.org/t/p/w500/1CikgOvtSbCeqhCCUJ53NKJe5pc.jpg",
-   "description": "Ali (Jared Ali) dan Zahra (Humairah Jahra), sepasang kakak-beradik yang hidup di bawah garis kemiskinan, terpaksa bergantian menggunakan sepasang sepatu untuk bersekolah setelah sepatu Zahra hilang. Demi menjaga rahasia itu dari orang tuanya, Ali mengikuti lomba lari dengan satu harapan sederhana: memenangkan sepasang sepatu untuk adiknya.",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt33054457",
-   "type": "movie",
-   "name": "Gowok: Kamasutra Jawa",
-   "poster": "https://image.tmdb.org/t/p/w500/k5nijiJPCn7cFF4KMEkHXnUIgEg.jpg",
+   "name": "Agak Laen: Menyala Pantiku!",
+   "poster": "https://image.tmdb.org/t/p/w500/2Jzfr9XdJ7o3TWecHUMOWoFGUXg.jpg",
    "description": "",
    "releaseInfo": "2025"
   },
   {
-   "id": "tt27641085",
+   "id": "tt38782610",
    "type": "movie",
-   "name": "Sijjin",
-   "poster": "https://image.tmdb.org/t/p/w500/6lLfy2AlvFkmixgLEyAxPAyjVfn.jpg",
-   "description": "",
-   "releaseInfo": "2023"
+   "name": "Munafik: Melawan Iblis",
+   "poster": "https://image.tmdb.org/t/p/w500/sXrzWnoA14DWSMUqCEY0o0CTxPg.jpg",
+   "description": "Di perjalanan pulang setelah membantu sebuah keluarga mengusir Iblis di tubuh anak mereka, Adam (Arya Saloka) seorang pengajar agama sekaligus praktisi ruqyah mengalami kecelakaan maut yang membuatnya kehilangan Aini, istrinya. Sejak saat itu ia berhenti melakukan ruqyah dan hidup dalam kesedihan berkepanjangan. Sampai suatu hari, ia diminta Anwar (Dimas Aditya) menyelamatkan Fitri (Acha Septriasa) seorang perawat sekaligus putri dari Mansur (Donny Damara), figur yang dihormati di desa tempat Adam tinggal. Adam yang awalnya menolak menemukan alasan untuk kembali melakukan ruqyah karena mengingat pesan mendiang istrinya. Namun, seiring waktu ia menemukan ada rahasia gelap di balik terror gaib yang menimpa Fitri.",
+   "releaseInfo": "2026"
   },
   {
-   "id": "tt11271990",
+   "id": "tt39555302",
    "type": "movie",
-   "name": "Ali & Ratu Ratu Queens",
-   "poster": "https://image.tmdb.org/t/p/w500/e8Cl3INZDciQMEhEkZtFOQvc37t.jpg",
-   "description": "Ali yang pergi ke New York demi mencari ibunya, Mia yang telah lama menghilang dari kehidupannya. Film yang disutradarai oleh Lucky Kuswandi ini terinspirasi dari kisah nyata.",
+   "name": "Zona Merah",
+   "poster": "https://image.tmdb.org/t/p/w500/eQ9Or3QKzUx9t7fwKjESSDfWIMG.jpg",
+   "description": "Virus merebak di kota Rimbalaya. Orang-orang terjangkit, dan jadi mayit. Maya (Aghny Haque) adalah penyintas yang bertahan hidup bersama adik dan orang-orang terdekatnya di kamp pengungsian. Namun, wabah mayit pun mengacau kamp tersebut. Mereka harus kabur dan mempertahankan nyawa, baik dari serangan mayit maupun orang-orang yang mencurigai mereka juga sudah terinfeksi.  Kemelut politik yang memanas, dan disinformasi yang disebar untuk menenangkan masyarakat juga semakin memperkeruh suasana. Akankah Maya dan kelompoknya mendapat pertolongan untuk segera keluar dari zona merah?",
+   "releaseInfo": "2027"
+  },
+  {
+   "id": "tt13387422",
+   "type": "movie",
+   "name": "Seperti Dendam, Rindu Harus Dibayar Tuntas",
+   "poster": "https://image.tmdb.org/t/p/w500/bvjKYCDI5M0M0mIv55NUPXTzGG3.jpg",
+   "description": "",
    "releaseInfo": "2021"
   },
   {
-   "id": "tt38865049",
+   "id": "tt27004148",
    "type": "movie",
-   "name": "Warkop DKI: ViRaLiN dOoOoNg..!!",
-   "poster": "https://image.tmdb.org/t/p/w500/w9B66TqXL0WGw2roQOk3ohxJQWM.jpg",
-   "description": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt36459577",
-   "type": "movie",
-   "name": "Empat Musim Pertiwi",
-   "poster": "https://image.tmdb.org/t/p/w500/gjDK2E0FNwCxy3B915ODQZfy4QD.jpg",
-   "description": "",
-   "releaseInfo": "2026"
+   "name": "Siksa Kubur",
+   "poster": "https://image.tmdb.org/t/p/w500/aBNkuQxJuWiaMjgXfyoVCJC9Blc.jpg",
+   "description": "Setelah kedua orang tuanya jadi korban bom bunuh diri Sita jadi tidak percaya agama. Sejak saat itu tujuan hidup Sita hanya satu: mencari orang yang paling berdosa dan ketika orang itu meninggal Sita ingin ikut masuk ke dalam kuburannya untuk membuktikan bahwa siksa kubur tidak ada dan agama tidak nyata. Namun, tentunya ada konsekuensi yang mengerikan bagi mereka yang tak percaya.",
+   "releaseInfo": "2024"
   },
   {
    "id": "tt39292550",
    "type": "movie",
    "name": "Tunggu Aku Sukses Nanti",
    "poster": "https://image.tmdb.org/t/p/w500/jtU7WqfnpWGkjTvzJyZD2H6jSp1.jpg",
-   "description": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt39315060",
-   "type": "movie",
-   "name": "Nobody Loves Kay",
-   "poster": "https://image.tmdb.org/t/p/w500/3L8uoyvVLyWfv4BiW33zY83KodO.jpg",
-   "description": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt43611167",
-   "type": "movie",
-   "name": "Festival Hantu Lapar",
-   "poster": "https://image.tmdb.org/t/p/w500/dzRfi07uuPGyBVh0PIQBdvPTmc.jpg",
    "description": "",
    "releaseInfo": "2026"
   },
@@ -425,52 +353,124 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt33349813",
+   "id": "tt37498793",
    "type": "movie",
-   "name": "La Tahzan: Cinta, Dosa, Luka...",
-   "poster": "https://image.tmdb.org/t/p/w500/y2IWi91VN8fS7kQffz1ifD2wTRr.jpg",
+   "name": "Children of Heaven",
+   "poster": "https://image.tmdb.org/t/p/w500/1CikgOvtSbCeqhCCUJ53NKJe5pc.jpg",
+   "description": "Ali (Jared Ali) dan Zahra (Humairah Jahra), sepasang kakak-beradik yang hidup di bawah garis kemiskinan, terpaksa bergantian menggunakan sepasang sepatu untuk bersekolah setelah sepatu Zahra hilang. Demi menjaga rahasia itu dari orang tuanya, Ali mengikuti lomba lari dengan satu harapan sederhana: memenangkan sepasang sepatu untuk adiknya.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt34548722",
+   "type": "movie",
+   "name": "Sore: Istri Dari Masa Depan",
+   "poster": "https://image.tmdb.org/t/p/w500/u4pNXPmBuYeTtksakUCZgJ1zpSB.jpg",
    "description": "",
    "releaseInfo": "2025"
   },
   {
-   "id": "tt10994712",
+   "id": "tt31592660",
    "type": "movie",
-   "name": "Sri Asih",
-   "poster": "https://image.tmdb.org/t/p/w500/j72XnYtOcQEuJw67SFwrVyX5fbP.jpg",
-   "description": "",
-   "releaseInfo": "2022"
+   "name": "Sumala",
+   "poster": "https://image.tmdb.org/t/p/w500/jCOac0WEpCz8KyQYV0MTQ5oSwmf.jpg",
+   "description": "Tanpa sepengetahuan Soedjiman suaminya, Sulastri melakukan perjanjian dengan iblis supaya ia bisa memiliki anak. Ia melahirkan anak kembar, Kumala yang bertahan hidup dan Sumala yang meninggal. Kumala tumbuh menjadi anak yang baik hati tapi cacat fisik dan mental. Ia sering mendapat perlakuan buruk dari orang-orang sekitarnya. Suatu hari Sumala datang dari dunia kematian dan membuat perhitungan kepada mereka yang telah menyakiti Kumala.",
+   "releaseInfo": "2024"
   },
   {
-   "id": "tt33349822",
+   "id": "tt32915470",
    "type": "movie",
-   "name": "Janur Ireng: Sewu Dino the Prequel",
-   "poster": "https://image.tmdb.org/t/p/w500/f0bnWrwAmx7su492TxIcpBmdfVv.jpg",
+   "name": "Norma: Antara Mertua dan Menantu",
+   "poster": "https://image.tmdb.org/t/p/w500/oEWtL2Rr5AuufFq57BjB7YZvLKv.jpg",
+   "description": "Norma yang baru menikah berharap pernikahannya bahagia, tanpa mengetahui bahwa suaminya diam-diam berselingkuh dengan ibunya.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt30750109",
+   "type": "movie",
+   "name": "Pemandi Jenazah",
+   "poster": "https://image.tmdb.org/t/p/w500/jNwAJVDAkVZCwg6PV7mPUaCP5az.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt36984240",
+   "type": "movie",
+   "name": "Kitab Sijjin & Illiyyin",
+   "poster": "https://image.tmdb.org/t/p/w500/6WTcQ95kWMLBi4HtxopXUW3QIsE.jpg",
+   "description": "Saat masih kecil, Yuli menyaksikan kedua orang tuanya tewas di tangan kekuatan misterius setelah ibunya dirasuki. Dicap sebagai anak yang dikutuk dan tidak diinginkan, ia bertahan hidup dan tumbuh di bawah naungan istri ayahnya yang lain, Ambar, dan putrinya, Laras, sambil menanggung penghinaan terus-menerus. Namun, semuanya berubah saat Ambar membisikkan rahasia terakhir ke telinga Yuli. Didorong oleh rasa dendam, Yuli melakukan ritual terlarang. Saat sihir hitam itu mengakar, dunia di sekitarnya mulai terurai.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt34984721",
+   "type": "movie",
+   "name": "Tenung",
+   "poster": "https://image.tmdb.org/t/p/w500/zOKTUp2ZjzUBIZAayhOnx9QicQr.jpg",
    "description": "",
    "releaseInfo": "2025"
   },
   {
-   "id": "tt10776270",
+   "id": "tt39240255",
    "type": "movie",
-   "name": "Sebelum Iblis Menjemput: Ayat 2",
-   "poster": "https://image.tmdb.org/t/p/w500/hqLQJ3ee8yKRoQbMPQT11JhlYCe.jpg",
-   "description": "Dua tahun setelah lolos dari teror iblis, seorang wanita muda masih dihantui penglihatan yang tidak wajar. Bahaya yang menanti dia dan teman-temannya semakin mengancam.",
-   "releaseInfo": "2020"
+   "name": "Surat untuk Masa Mudaku",
+   "poster": "https://image.tmdb.org/t/p/w500/xxwgHtSCcUeo21jwui1i2KYKhr9.jpg",
+   "description": "Di sebuah panti asuhan, seorang remaja pemberontak dan pengurus pendiam tanpa diduga menjadi sahabat, saat mereka berusaha untuk berdamai dengan masa lalu penuh luka.",
+   "releaseInfo": "2026"
   },
   {
-   "id": "tt1368116",
+   "id": "tt39388291",
    "type": "movie",
-   "name": "Merantau",
-   "poster": "https://image.tmdb.org/t/p/w500/sQ6v7TDLiGhNoF8f8aHSIkQZDai.jpg",
-   "description": "Di Minangkabau, Sumatra Barat, Merantau adalah tradisi yang harus dijalankan setiap anak laki-laki. Yuda (Iko Uwais), pesilat Harimau handal, dalam persiapan akhir untuk memulai perantauannya. Ia harus meninggalkan keluarganya, ibu tercinta, Wulan (Christine Hakim), dan udanya, Yayan (Donny Alamsyah), kenyamanan dan keindahan kampung halamannya, dan membuat nama untuk dirinya di keserabutan kota Jakarta.",
-   "releaseInfo": "2009"
-  },
-  {
-   "id": "tt26903085",
-   "type": "movie",
-   "name": "Jatuh Cinta Seperti di Film-Film",
-   "poster": "https://image.tmdb.org/t/p/w500/nvCFJIj4cJXZeOwGU0sns0g03K1.jpg",
+   "name": "Baby Udon",
+   "poster": "https://image.tmdb.org/t/p/w500/ge7LZLK3B64CQohvPPnEM38eGjq.jpg",
    "description": "",
-   "releaseInfo": "2023"
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt8512746",
+   "type": "movie",
+   "name": "Kuntilanak",
+   "poster": "https://image.tmdb.org/t/p/w500/8uChA7zGYMBk8Xc57LAKzofyaku.jpg",
+   "description": "Sekelompok anak-anak nekat mengeksplor rumah terbengkalai demi memenangkan sayembara reality show untuk membuktikan kebenaran adanya Kuntilanak yang suka menculik anak kecil. Petualangan yang mereka pikir akan membawa keseruan justru menjadi malapetaka saat Kuntilanak, sang makhluk mengerikan yang masuk ke dunia manusia melalui sebuah cermin kuno kini memburu mereka sebagai korban baru.",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt33701992",
+   "type": "movie",
+   "name": "2nd Miracle in Cell No. 7",
+   "poster": "https://image.tmdb.org/t/p/w500/eSrb6n8zx5IpqiIOmpAtF4gXEYA.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt41272731",
+   "type": "movie",
+   "name": "Kuasa Gelap: Perjanjian Darah",
+   "poster": "https://image.tmdb.org/t/p/w500/pnr5cn7TJlGw6yUMgbCtDkGRLuQ.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31109457",
+   "type": "movie",
+   "name": "Kang Mak from Pee Mak",
+   "poster": "https://image.tmdb.org/t/p/w500/263aNd2xQxVZUpvA5iF4nUMjkrC.jpg",
+   "description": "",
+   "releaseInfo": "2024"
+  },
+  {
+   "id": "tt11572502",
+   "type": "movie",
+   "name": "Danur: The Last Chapter",
+   "poster": "https://image.tmdb.org/t/p/w500/5AeiKN5nbjKsfUEKZwXiQczkpuV.jpg",
+   "description": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt34548453",
+   "type": "movie",
+   "name": "Lobang Buaya, 309 Hari Sebelum Tragedi Berdarah",
+   "poster": "https://image.tmdb.org/t/p/w500/eWgVIP4Z3BkgdOSbkO6Sr46ffyt.jpg",
+   "description": "",
+   "releaseInfo": "2026"
   }
  ]
 }
